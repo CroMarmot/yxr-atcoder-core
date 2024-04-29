@@ -3,11 +3,11 @@ from typing import cast
 from bs4 import BeautifulSoup
 import bs4
 
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 from ac_core.utils import HTML_PARSER
 
-logger = getLogger(__name__)
+logger = getLogger('yxr-atcoder-core')
 
 
 def is_logged_in(http_util: HttpUtilInterface) -> bool:
@@ -29,7 +29,7 @@ def is_logged_in(http_util: HttpUtilInterface) -> bool:
       print(fetch_login(h, 'username', 'password'))
       print(is_logged_in(h))
   """
-  html = http_util.get(f"{_SITE_URL}/home").text
+  html = http_util.get(f"{SITE_URL}/home").text
   soup = BeautifulSoup(html, HTML_PARSER)
   dropdown_menus = soup.find_all('ul', class_="dropdown-menu")
   found_user_link = False
@@ -64,7 +64,7 @@ def fetch_login(http_util: HttpUtilInterface, username: str, password: str) -> b
       print(is_logged_in(h))
   """
   try:
-    res = http_util.get(_SITE_URL + '/login')
+    res = http_util.get(SITE_URL + '/login')
     soup = BeautifulSoup(res.text, HTML_PARSER)
     csrf_token = cast(bs4.Tag, soup.find(attrs={'name': 'csrf_token'})).get('value')
     post_data = {
@@ -82,17 +82,6 @@ def fetch_login(http_util: HttpUtilInterface, username: str, password: str) -> b
     logger.exception(e)
     return False
   return is_logged_in(http_util)
-
-
-class InvalidSessionError(Exception):
-  """
-    :meta private:
-  """
-  # not use, hide in doc now
-  DEFAULT_MESSAGE = "Your login session is invalid. please relogin."
-
-  def __init__(self, message: str = DEFAULT_MESSAGE) -> None:
-    super().__init__(message)
 
 
 # TODO logout support

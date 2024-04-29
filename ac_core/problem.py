@@ -5,7 +5,7 @@ from typing import Dict, Iterator, List, Optional, Tuple
 
 from bs4 import BeautifulSoup
 import bs4
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.modal.problem_test_case import ProblemTestCase
 from ac_core.utils import HTML_PARSER, get_direct_children_text, remove_prefix, remove_suffix
 from ac_core.utils.html_parse_helper import parse_start_end, parse_url
@@ -195,7 +195,7 @@ def parse_task(html: str) -> ProblemResult:
   contest_info = soup.find(class_="contest-title")
   assert isinstance(contest_info, bs4.Tag)
   contest_name = contest_info.text
-  contest_url = _SITE_URL + contest_info.attrs["href"]
+  contest_url = SITE_URL + contest_info.attrs["href"]
   start_time, end_time = parse_start_end(soup)
 
   return ProblemResult(

@@ -1,1 +1,1 @@
-_SITE_URL = "https://atcoder.jp"
+SITE_URL = "https://atcoder.jp"

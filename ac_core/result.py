@@ -5,7 +5,7 @@ import os
 import re
 
 from bs4 import BeautifulSoup
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 
@@ -21,6 +21,7 @@ class SubmissionResult:
     WA: str = 'Wrong Answer'
     CE: str = 'Compilation Error'
     TLE: str = 'Time Limit Exceeded'
+    MLE: str = 'Memory Limit Exceeded'
 
   id: str = ''
   url: str = ''  # json url for refetch
@@ -42,7 +43,7 @@ def parse_result(resp: str) -> SubmissionResult:
 
     :examples:
 
-    .. code-block:: 
+    .. code-block::
 
         import requests
         from ac_core.result import parse_result
@@ -85,13 +86,13 @@ def parse_result(resp: str) -> SubmissionResult:
 
 def fetch_result_by_url(http_util: HttpUtilInterface, json_url: str) -> SubmissionResult:
   """parse submit result by *http_util* with submission *json_url*.
-  
+
     :param http_util: e.g. ``requests.session()``
     :param json_url: e.g. ``https://atcoder.jp/contests/abc101/submissions/me/status/json?sids[]=5371077``
 
     :examples:
 
-    .. code-block:: 
+    .. code-block::
 
         import requests
         from ac_core.result import fetch_result_by_url
@@ -99,7 +100,7 @@ def fetch_result_by_url(http_util: HttpUtilInterface, json_url: str) -> Submissi
 
     the structured data returned by :py:func:`fetch_result` has the submission json url
 
-    .. code-block:: 
+    .. code-block::
 
         import requests
         from ac_core.auth import fetch_login, is_logged_in
@@ -133,20 +134,20 @@ def _parse_json_url(html: str):
   r = re.search('<td class="text-center">.*?"/contests/(.*?)/submissions/([0-9]*?)\">Detail</a>', str(soup),
                 re.DOTALL | re.MULTILINE)
   assert r is not None  # no submission
-  return os.path.join(_SITE_URL, f"contests/{r.group(1)}/submissions/me/status/json?sids[]={r.group(2)}")
+  return os.path.join(SITE_URL, f"contests/{r.group(1)}/submissions/me/status/json?sids[]={r.group(2)}")
 
 
 def fetch_result(http_util: HttpUtilInterface, problem_url: str) -> SubmissionResult:
   """parse submit result by *http_util* with *problem_url*.
-    
+
     You need logged in before using this method. This function will find your last submission for the problem.
-  
+
     :param http_util: e.g. ``requests.session()``
     :param problem_url: e.g. ``https://atcoder.jp/contests/abc275/tasks/abc275_f``
 
     :examples:
 
-    .. code-block:: 
+    .. code-block::
 
         import requests
         from ac_core.auth import fetch_login, is_logged_in

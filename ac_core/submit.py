@@ -4,7 +4,7 @@ from typing import Dict, cast
 from bs4 import BeautifulSoup
 import bs4
 
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface, HttpRespInterface
 from ac_core.url import url_2_contest_id
 from ac_core.utils import HTML_PARSER
@@ -38,7 +38,7 @@ def problem_url_2_submit_url(problem_url: str) -> str:
         print(problem_url_2_submit_url('https://atcoder.jp/contests/abc285/tasks/abc285_a'))
   """
   contest_id = url_2_contest_id(problem_url)
-  return _SITE_URL + '/contests/' + contest_id + '/submit'
+  return SITE_URL + '/contests/' + contest_id + '/submit'
 
 
 def fetch_submit(http_util: HttpUtilInterface, problem_url: str, lang_id: str, source_code: str) -> HttpRespInterface:

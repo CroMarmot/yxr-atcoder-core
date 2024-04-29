@@ -3,7 +3,7 @@ from typing import List, cast
 from bs4 import BeautifulSoup
 import bs4
 from dataclasses_json import dataclass_json
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 from ac_core.utils import HTML_PARSER, time_str_2_timestamp
@@ -69,7 +69,7 @@ def fetch_list(http_util: HttpUtilInterface) -> ContestListPage:
         from ac_core.contest import fetch_list
         print(fetch_list(requests.session()))
   """
-  url = _SITE_URL + '/contests/'
+  url = SITE_URL + '/contests/'
   resp = http_util.get(url)
   assert resp.status_code == 200
   return parse_list(resp.text)

@@ -8,7 +8,7 @@ from ac_core.modal.problem_test_case import ProblemTestCase
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 from ac_core.problem import parse_task
 from ac_core.utils import HTML_PARSER, remove_suffix
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.utils.html_parse_helper import parse_start_end, parse_url
 
 
@@ -74,7 +74,7 @@ def parse_tasks(html: str) -> ParserResult:
   for tr in trs:
     tds = tr.find_all('td')
     assert len(tds) > 0
-    url = _SITE_URL + tds[1].find('a')['href']
+    url = SITE_URL + tds[1].find('a')['href']
     alphabet = tds[0].text
     name = tds[1].text
     if tds[2].text.endswith(' msec'):
@@ -126,7 +126,7 @@ def fetch_tasks(http_util: HttpUtilInterface, contest_id: str) -> FetchResult:
         from ac_core.contest import fetch_tasks
         print(fetch_tasks(requests.session(), 'abc259')) # pass contest id
   """
-  contest_url = _SITE_URL + '/contests/' + contest_id + '/tasks'
+  contest_url = SITE_URL + '/contests/' + contest_id + '/tasks'
   contest_resp = http_util.get(contest_url)
   assert contest_resp.status_code == 200
   contest_result = contest_resp.text
@@ -174,7 +174,7 @@ def fetch_tasks_meta(http_util: HttpUtilInterface, contest_id: str) -> ParserRes
         from ac_core.contest import fetch_tasks_meta
         print(fetch_tasks_meta(requests.session(), 'abc260'))
   """
-  url = os.path.join(_SITE_URL, 'contests', contest_id, 'tasks')
+  url = os.path.join(SITE_URL, 'contests', contest_id, 'tasks')
   resp = http_util.get(url)
   assert resp.status_code == 200
   return parse_tasks(resp.text)

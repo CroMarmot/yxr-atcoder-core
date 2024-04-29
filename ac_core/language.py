@@ -3,7 +3,7 @@ from typing import List
 
 from bs4 import BeautifulSoup, Tag
 
-from ac_core.constant import _SITE_URL
+from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 
@@ -30,7 +30,7 @@ def fetch_language(http_util: HttpUtilInterface) -> List[LanguageKV]:
         assert(is_logged_in(h))
         print(fetch_language(h))
   """
-  url = _SITE_URL + '/contests/practice/submit'
+  url = SITE_URL + '/contests/practice/submit'
   resp = http_util.get(url)
   assert resp.status_code == 200
   soup = BeautifulSoup(resp.text, 'lxml')
