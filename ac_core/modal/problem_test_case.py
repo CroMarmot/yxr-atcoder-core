@@ -1,8 +1,7 @@
-from dataclasses import dataclass
+from pydantic import BaseModel
 
 
-@dataclass
-class ProblemTestCase():
+class ProblemTestCase(BaseModel):
   title: str
   input: str = ''
   output: str = ''

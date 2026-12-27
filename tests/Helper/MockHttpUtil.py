@@ -1,6 +1,6 @@
-from dataclasses import dataclass
 import os
 from typing import Dict
+from pydantic import BaseModel
 from tests.constant import test_dir
 
 url2file: Dict[str, str] = {}
@@ -18,8 +18,7 @@ url2file['https://atcoder.jp/contests/practice/submit'] = 'submit.html'
 site304: Dict[str, str] = {}
 
 
-@dataclass
-class MockResp:
+class MockResp(BaseModel):
   status_code: int
   text: str
 

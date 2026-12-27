@@ -1,21 +1,16 @@
-from dataclasses import dataclass, field
 import json
 from typing import Any, Dict, List
-from dataclasses_json import dataclass_json
+from pydantic import BaseModel, Field
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 
-@dataclass_json
-@dataclass
-class TaskInfoStruct:
+class TaskInfoStruct(BaseModel):
   Assignment: str = "A"
   TaskName: str = "Middle  Letter"
   TaskScreenName: str = "abc266_a"
 
 
-@dataclass_json
-@dataclass
-class TaskResultsStruct:
+class TaskResultsStruct(BaseModel):
   Additional: Any = None
   Count: int = 1
   Elapsed: int = 84000000000
@@ -28,9 +23,7 @@ class TaskResultsStruct:
   SubmissionID: int = 34368488
 
 
-@dataclass_json
-@dataclass
-class TotalResultStruct:
+class TotalResultStruct(BaseModel):
   Accepted: int = 8
   Additional: Any = None
   Count: int = 8
@@ -40,9 +33,7 @@ class TotalResultStruct:
   Score: int = 320000
 
 
-@dataclass_json
-@dataclass
-class StandingsDataStruct:
+class StandingsDataStruct(BaseModel):
   Additional: Any = None
   Affiliation: str = "Peking University"
   AtCoderRank: int = 18
@@ -53,25 +44,19 @@ class StandingsDataStruct:
   OldRating: int = 3337
   Rank: int = 1
   Rating: int = 3337
-  TaskResults: Dict[str, TaskResultsStruct] = field(default_factory=lambda: {})
-  TotalResult: TotalResultStruct = field(default_factory=lambda: TotalResultStruct())
+  TaskResults: Dict[str, TaskResultsStruct] = Field(default_factory=dict)
+  TotalResult: TotalResultStruct = Field(default_factory=TotalResultStruct)
   UserIsDeleted: bool = False
   UserName: str = "jiangly"
   UserScreenName: str = "jiangly"
 
 
-@dataclass_json
-@dataclass
-class StandingStruct:
+class StandingStruct(BaseModel):
   AdditionalColumns: Any = None
   Fixed: bool = False
-  StandingsData: List[StandingsDataStruct] = field(default_factory=lambda: [])
-  TaskInfo: List[TaskInfoStruct] = field(default_factory=lambda: [])
+  StandingsData: List[StandingsDataStruct] = Field(default_factory=list)
+  TaskInfo: List[TaskInfoStruct] = Field(default_factory=list)
   Translation: Any = None
-
-  @staticmethod
-  def from_dict(o) -> 'StandingStruct':  # https://github.com/lidatong/dataclasses-json/issues/23
-    assert (False)
 
 
 def parse_standing(html: str) -> StandingStruct:
@@ -90,7 +75,7 @@ def parse_standing(html: str) -> StandingStruct:
             print(parse_standing(r.text)) # pass html
   """
   json_res = json.loads(html)
-  return StandingStruct.from_dict(json_res)
+  return StandingStruct.model_validate(json_res)
 
 
 def fetch_standing(http_util: HttpUtilInterface, contest_id: str) -> StandingStruct:

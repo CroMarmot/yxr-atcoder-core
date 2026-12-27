@@ -1,8 +1,8 @@
-from dataclasses import dataclass
 from typing import Dict, cast
 
 from bs4 import BeautifulSoup
 import bs4
+from pydantic import BaseModel
 
 from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface, HttpRespInterface
@@ -10,8 +10,7 @@ from ac_core.url import url_2_contest_id
 from ac_core.utils import HTML_PARSER
 
 
-@dataclass
-class SubmitResult:
+class SubmitResult(BaseModel):
   url: str
 
 

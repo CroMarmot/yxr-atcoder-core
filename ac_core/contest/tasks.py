@@ -1,8 +1,8 @@
 import os
-from dataclasses import dataclass
 from typing import List, cast
 from bs4 import BeautifulSoup
 import bs4
+from pydantic import BaseModel
 
 from ac_core.modal.problem_test_case import ProblemTestCase
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
@@ -12,8 +12,7 @@ from ac_core.constant import SITE_URL
 from ac_core.utils.html_parse_helper import parse_start_end, parse_url
 
 
-@dataclass
-class ParserProblemResult:
+class ParserProblemResult(BaseModel):
   id: str
   url: str
   name: str
@@ -21,8 +20,7 @@ class ParserProblemResult:
   memory_limit_kb: int  # kb
 
 
-@dataclass
-class ParserResult:
+class ParserResult(BaseModel):
   start_time: int
   end_time: int
   name: str
@@ -30,8 +28,7 @@ class ParserResult:
   problems: List[ParserProblemResult]
 
 
-@dataclass
-class FetchProblemResult:
+class FetchProblemResult(BaseModel):
   id: str
   url: str
   name: str
@@ -41,8 +38,7 @@ class FetchProblemResult:
   tests: List[ProblemTestCase]
 
 
-@dataclass
-class FetchResult:
+class FetchResult(BaseModel):
   start_time: int
   end_time: int
   name: str

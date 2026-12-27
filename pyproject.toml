@@ -13,7 +13,7 @@ dependencies = [
   "beautifulsoup4 >= 4",
   "lxml >= 4",
   "types-beautifulsoup4",
-  "dataclasses-json",
+  "pydantic >= 2",
   "toml",
 ]
 readme = "README.md"

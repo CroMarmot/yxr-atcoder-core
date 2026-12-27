@@ -1,10 +1,10 @@
-from dataclasses import dataclass
 from logging import getLogger
 import re
 from typing import Dict, Iterator, List, Optional, Tuple
 
 from bs4 import BeautifulSoup
 import bs4
+from pydantic import BaseModel
 from ac_core.constant import SITE_URL
 from ac_core.modal.problem_test_case import ProblemTestCase
 from ac_core.utils import HTML_PARSER, get_direct_children_text, remove_prefix, remove_suffix
@@ -19,12 +19,11 @@ class SampleParseError(RuntimeError):
     super().__init__(message)
 
 
-@dataclass
-class ProblemResult():
+class ProblemResult(BaseModel):
   id: str
   url: str
   name: str
-  score: int
+  score: Optional[int]
   tests: List[ProblemTestCase]
   contest_name: str
   contest_url: str

@@ -1,17 +1,14 @@
-from dataclasses import dataclass
 from typing import List, cast
 from bs4 import BeautifulSoup
 import bs4
-from dataclasses_json import dataclass_json
+from pydantic import BaseModel
 from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 from ac_core.utils import HTML_PARSER, time_str_2_timestamp
 
 
-@dataclass_json
-@dataclass
-class ContestListItem:
+class ContestListItem(BaseModel):
   start_timestamp: int
   name: str
   url: str
@@ -19,9 +16,7 @@ class ContestListItem:
   duration: int  # min
 
 
-@dataclass_json
-@dataclass
-class ContestListPage:
+class ContestListPage(BaseModel):
   up_comming: List[ContestListItem]
   recent: List[ContestListItem]
 

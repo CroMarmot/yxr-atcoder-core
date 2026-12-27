@@ -1,27 +1,26 @@
-from dataclasses import dataclass
 from enum import Enum
 import json
 import os
 import re
 
 from bs4 import BeautifulSoup
+from pydantic import BaseModel
 from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 
-@dataclass
-class SubmissionResult:
+class SubmissionResult(BaseModel):
 
   class Status(Enum):
-    INIT: str = 'Init'
-    PENDING: str = 'Waiting for Judging'
-    RUNNING: str = 'Judging'
-    RE: str = 'Runtime Error'
-    AC: str = 'Accepted'
-    WA: str = 'Wrong Answer'
-    CE: str = 'Compilation Error'
-    TLE: str = 'Time Limit Exceeded'
-    MLE: str = 'Memory Limit Exceeded'
+    INIT = 'Init'
+    PENDING = 'Waiting for Judging'
+    RUNNING = 'Judging'
+    RE = 'Runtime Error'
+    AC = 'Accepted'
+    WA = 'Wrong Answer'
+    CE = 'Compilation Error'
+    TLE = 'Time Limit Exceeded'
+    MLE = 'Memory Limit Exceeded'
 
   id: str = ''
   url: str = ''  # json url for refetch

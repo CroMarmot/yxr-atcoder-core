@@ -1,16 +1,15 @@
-from dataclasses import dataclass
-from typing import List
+from typing import List, Optional
 
 from bs4 import BeautifulSoup, Tag
+from pydantic import BaseModel
 
 from ac_core.constant import SITE_URL
 from ac_core.interfaces.HttpUtil import HttpUtilInterface
 
 
-@dataclass
-class LanguageKV:
-  value: str
-  text: str
+class LanguageKV(BaseModel):
+  value: Optional[str]
+  text: Optional[str]
 
 
 def fetch_language(http_util: HttpUtilInterface) -> List[LanguageKV]:
