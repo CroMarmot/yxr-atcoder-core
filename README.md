@@ -4,7 +4,7 @@
 [![pages-build-deployment](https://github.com/CroMarmot/yxr-atcoder-core/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/CroMarmot/yxr-atcoder-core/actions/workflows/pages/pages-build-deployment)
 [![Unit test](https://github.com/CroMarmot/yxr-atcoder-core/actions/workflows/unit-test.yml/badge.svg)](https://github.com/CroMarmot/yxr-atcoder-core/actions/workflows/unit-test.yml)
 
-![python3.8+](https://shields.io/badge/python-3.8+-green?logo=python)
+![python3.10-3.14](https://shields.io/badge/python-3.10~3.14-green?logo=python)
 ![requests](https://shields.io/badge/requests-2-green)
 ![BeautifulSoup4](https://shields.io/badge/BeautifulSoup-4-green)
 ![lxml](https://shields.io/badge/lxml-4-green)
@@ -13,7 +13,7 @@
 
 ## About
 
-Some Atcoder core api with `python >= 3.8`.
+Some Atcoder core api with `python >= 3.10` (3.10 ~ 3.14).
 
 Based on this library, you can easily build command-line programs and intermediate services.
 
