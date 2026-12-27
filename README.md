@@ -23,6 +23,8 @@ Based on this library, you can easily build command-line programs and intermedia
 
 [Developer Document](https://cromarmot.github.io/yxr-atcoder-core/dev/index.html)
 
+[中文文档](https://cromarmot.github.io/yxr-atcoder-core/zh/index.html)
+
 ## Currrent Feature List
 
 - ac_core.auth module
