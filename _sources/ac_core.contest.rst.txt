@@ -1,0 +1,37 @@
+ac\_core.contest package
+========================
+
+Submodules
+----------
+
+ac\_core.contest.listpage module
+--------------------------------
+
+.. automodule:: ac_core.contest.listpage
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+ac\_core.contest.standing module
+--------------------------------
+
+.. automodule:: ac_core.contest.standing
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+ac\_core.contest.tasks module
+-----------------------------
+
+.. automodule:: ac_core.contest.tasks
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+Module contents
+---------------
+
+.. automodule:: ac_core.contest
+   :members:
+   :show-inheritance:
+   :undoc-members:

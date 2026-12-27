@@ -1,21 +1,22 @@
 <!doctype html>
-<html class="no-js" lang="en">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <meta name="color-scheme" content="light dark"><link rel="index" title="Index" href="#" /><link rel="search" title="Search" href="search.html" />
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><link rel="index" title="Index" href="#"><link rel="search" title="Search" href="search.html">
 
-    <!-- Generated with Sphinx 7.0.1 and Furo 2023.05.20 --><title>Index - yxr-atcoder-core 0.0.3.3 documentation</title>
-<link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?digest=e6660623a769aa55fea372102b9bf3151b292993" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?digest=30d1aed668e5c3a91c3e3bf6a60b675221979f0e" />
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 --><title>Index - yxr-atcoder-core 0.0.4.1 documentation</title>
+<link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=663eb1fb" />
     
     
 
 
 <style>
   body {
-    --color-code-background: #f8f8f8;
-  --color-code-foreground: black;
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
   
   }
   @media not print {
@@ -66,7 +67,7 @@
   <symbol id="svg-sun" viewBox="0 0 24 24">
     <title>Light mode</title>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
       <circle cx="12" cy="12" r="5"></circle>
       <line x1="12" y1="1" x2="12" y2="3"></line>
       <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -81,34 +82,73 @@
   <symbol id="svg-moon" viewBox="0 0 24 24">
     <title>Dark mode</title>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
       <path stroke="none" d="M0 0h24v24H0z" fill="none" />
       <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
     </svg>
   </symbol>
-  <symbol id="svg-sun-half" viewBox="0 0 24 24">
-    <title>Auto light/dark mode</title>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-shadow">
-      <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M13 12h5" />
-      <path d="M13 15h4" />
-      <path d="M13 18h1" />
-      <path d="M13 9h4" />
-      <path d="M13 6h1" />
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
     </svg>
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
 
 
@@ -116,25 +156,23 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
-      <a href="index.html"><div class="brand">yxr-atcoder-core 0.0.3.3 documentation</div></a>
+      <a href="index.html"><div class="brand">yxr-atcoder-core 0.0.4.1 documentation</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
-          <svg class="theme-icon-when-auto"><use href="#svg-sun-half"></use></svg>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -143,24 +181,26 @@
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
   
-  
-  <span class="sidebar-brand-text">yxr-atcoder-core 0.0.3.3 documentation</span>
+  <span class="sidebar-brand-text">yxr-atcoder-core 0.0.4.1 documentation</span>
   
 </a><form class="sidebar-search-container" method="get" action="search.html" role="search">
   <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
   <input type="hidden" name="check_keywords" value="yes">
   <input type="hidden" name="area" value="default">
 </form>
-<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-language"><a class="sidebar-language-link active" href="#">English</a>
+  <span class="sidebar-language-sep">/</span>
+  <a class="sidebar-language-link" href="zh/index.html">中文</a>
+</div><div class="sidebar-tree">
   <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul>
-<li class="toctree-l1 has-children"><a class="reference internal" href="usage/index.html">User</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of User</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="usage/index.html">User</a><input aria-label="Toggle navigation of User" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="usage/00_install.html">Install</a></li>
 <li class="toctree-l2"><a class="reference internal" href="usage/01_http_instance.html">http instance</a></li>
 <li class="toctree-l2"><a class="reference internal" href="usage/02_examples.html">Examples</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="dev/index.html">Developer</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of Developer</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="dev/index.html">Developer</a><input aria-label="Toggle navigation of Developer" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="dev/00_install.html">Install</a></li>
 <li class="toctree-l2"><a class="reference internal" href="dev/01_doc.html">Doc</a></li>
 <li class="toctree-l2"><a class="reference internal" href="dev/02_debug.html">Debug</a></li>
@@ -170,8 +210,9 @@
 <li class="toctree-l2"><a class="reference internal" href="dev/06_publish.html">Publish</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="modules.html">ac_core</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of ac_core</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l2 has-children"><a class="reference internal" href="ac_core.html">ac_core package</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of ac_core package</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="modules.html">ac_core</a><input aria-label="Toggle navigation of ac_core" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="ac_core.html">ac_core package</a><input aria-label="Toggle navigation of ac_core package" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="ac_core.contest.html">ac_core.contest package</a></li>
 <li class="toctree-l3"><a class="reference internal" href="ac_core.interfaces.html">ac_core.interfaces package</a></li>
 <li class="toctree-l3"><a class="reference internal" href="ac_core.modal.html">ac_core.modal package</a></li>
 <li class="toctree-l3"><a class="reference internal" href="ac_core.utils.html">ac_core.utils package</a></li>
@@ -199,23 +240,22 @@
         </a>
         <div class="content-icon-container">
           <div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
-              <svg class="theme-icon-when-auto"><use href="#svg-sun-half"></use></svg>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
               <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
-        <article role="main">
+        <article role="main" id="furo-main-content">
           
 <section class="genindex-section">
   <h1 id="index">Index</h1>
-  <div class="genindex-jumpbox"><a href="#A"><strong>A</strong></a> | <a href="#C"><strong>C</strong></a> | <a href="#E"><strong>E</strong></a> | <a href="#F"><strong>F</strong></a> | <a href="#G"><strong>G</strong></a> | <a href="#H"><strong>H</strong></a> | <a href="#I"><strong>I</strong></a> | <a href="#L"><strong>L</strong></a> | <a href="#M"><strong>M</strong></a> | <a href="#N"><strong>N</strong></a> | <a href="#O"><strong>O</strong></a> | <a href="#P"><strong>P</strong></a> | <a href="#R"><strong>R</strong></a> | <a href="#S"><strong>S</strong></a> | <a href="#T"><strong>T</strong></a> | <a href="#U"><strong>U</strong></a> | <a href="#V"><strong>V</strong></a> | <a href="#W"><strong>W</strong></a></div>
+  <div class="genindex-jumpbox"><a href="#A"><strong>A</strong></a> | <a href="#C"><strong>C</strong></a> | <a href="#D"><strong>D</strong></a> | <a href="#E"><strong>E</strong></a> | <a href="#F"><strong>F</strong></a> | <a href="#G"><strong>G</strong></a> | <a href="#H"><strong>H</strong></a> | <a href="#I"><strong>I</strong></a> | <a href="#L"><strong>L</strong></a> | <a href="#M"><strong>M</strong></a> | <a href="#N"><strong>N</strong></a> | <a href="#O"><strong>O</strong></a> | <a href="#P"><strong>P</strong></a> | <a href="#R"><strong>R</strong></a> | <a href="#S"><strong>S</strong></a> | <a href="#T"><strong>T</strong></a> | <a href="#U"><strong>U</strong></a> | <a href="#V"><strong>V</strong></a> | <a href="#W"><strong>W</strong></a></div>
 </section>
 <section id="A" class="genindex-section">
   <h2>A</h2>
@@ -248,7 +288,28 @@
     ac_core.contest
 
         <ul>
-          <li><a href="ac_core.html#module-ac_core.contest">module</a>
+          <li><a href="ac_core.contest.html#module-ac_core.contest">module</a>
+</li>
+        </ul></li>
+        <li>
+    ac_core.contest.listpage
+
+        <ul>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.listpage">module</a>
+</li>
+        </ul></li>
+        <li>
+    ac_core.contest.standing
+
+        <ul>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.standing">module</a>
+</li>
+        </ul></li>
+        <li>
+    ac_core.contest.tasks
+
+        <ul>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.tasks">module</a>
 </li>
         </ul></li>
         <li>
@@ -279,6 +340,8 @@
           <li><a href="ac_core.modal.html#module-ac_core.modal">module</a>
 </li>
         </ul></li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li>
     ac_core.modal.problem_test_case
 
@@ -286,8 +349,6 @@
           <li><a href="ac_core.modal.html#module-ac_core.modal.problem_test_case">module</a>
 </li>
         </ul></li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li>
     ac_core.problem
 
@@ -330,23 +391,23 @@
           <li><a href="ac_core.utils.html#module-ac_core.utils.html_parse_helper">module</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Accepted">Accepted (ac_core.contest.TotalResultStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Accepted">Accepted (ac_core.contest.standing.TotalResultStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Additional">Additional (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Additional">Additional (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Additional">(ac_core.contest.TaskResultsStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Additional">(ac_core.contest.standing.TaskResultsStruct attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Additional">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Additional">(ac_core.contest.standing.TotalResultStruct attribute)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct.AdditionalColumns">AdditionalColumns (ac_core.contest.StandingStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.AdditionalColumns">AdditionalColumns (ac_core.contest.standing.StandingStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Affiliation">Affiliation (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Affiliation">Affiliation (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.Assignment">Assignment (ac_core.contest.TaskInfoStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskInfoStruct.Assignment">Assignment (ac_core.contest.standing.TaskInfoStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.AtCoderRank">AtCoderRank (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.AtCoderRank">AtCoderRank (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -358,25 +419,43 @@
     <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.Status.CE">CE (ac_core.result.SubmissionResult.Status attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Competitions">Competitions (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Competitions">Competitions (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.problem.ProblemResult.contest_end">contest_end (ac_core.problem.ProblemResult attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.problem.ProblemResult.contest_name">contest_name (ac_core.problem.ProblemResult attribute)</a>
 </li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.problem.ProblemResult.contest_start">contest_start (ac_core.problem.ProblemResult attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.problem.ProblemResult.contest_url">contest_url (ac_core.problem.ProblemResult attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Count">Count (ac_core.contest.TaskResultsStruct attribute)</a>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem">ContestListItem (class in ac_core.contest.listpage)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.ContestListPage">ContestListPage (class in ac_core.contest)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Count">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListPage">(class in ac_core.contest.listpage)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Country">Country (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Count">Count (ac_core.contest.standing.TaskResultsStruct attribute)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Count">(ac_core.contest.standing.TotalResultStruct attribute)</a>
+</li>
+        </ul></li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Country">Country (ac_core.contest.standing.StandingsDataStruct attribute)</a>
+</li>
+    </ul></td>
+  </tr></table>
+</section>
+
+<section id="D" class="genindex-section">
+  <h2>D</h2>
+  <table style="width: 100%" class="indextable genindextable"><tr>
+    <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.duration">duration (ac_core.contest.listpage.ContestListItem attribute)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -386,18 +465,18 @@
   <h2>E</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Elapsed">Elapsed (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Elapsed">Elapsed (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Elapsed">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Elapsed">(ac_core.contest.standing.TotalResultStruct attribute)</a>
 </li>
         </ul></li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.FetchResult.end_time">end_time (ac_core.contest.FetchResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.end_time">end_time (ac_core.contest.tasks.FetchResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserResult.end_time">(ac_core.contest.ParserResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.end_time">(ac_core.contest.tasks.ParserResult attribute)</a>
 </li>
         </ul></li>
     </ul></td>
@@ -408,62 +487,56 @@
   <h2>F</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Failure">Failure (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Failure">Failure (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.submit.fetch_fields">fetch_fields() (in module ac_core.submit)</a>
 </li>
         <li><a href="ac_core.html#ac_core.language.fetch_language">fetch_language() (in module ac_core.language)</a>
 </li>
+        <li><a href="ac_core.contest.html#ac_core.contest.fetch_list">fetch_list() (in module ac_core.contest)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.fetch_list">(in module ac_core.contest.listpage)</a>
+</li>
+        </ul></li>
         <li><a href="ac_core.html#ac_core.auth.fetch_login">fetch_login() (in module ac_core.auth)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.fetch_result">fetch_result() (in module ac_core.result)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.fetch_result_by_url">fetch_result_by_url() (in module ac_core.result)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.fetch_standing">fetch_standing() (in module ac_core.contest)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.fetch_standing">fetch_standing() (in module ac_core.contest)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.fetch_standing">(in module ac_core.contest.standing)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.submit.fetch_submit">fetch_submit() (in module ac_core.submit)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.fetch_tasks">fetch_tasks() (in module ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.fetch_tasks_meta">fetch_tasks_meta() (in module ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult">FetchProblemResult (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.FetchResult">FetchResult (class in ac_core.contest)</a>
-</li>
+        </ul></li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct.Fixed">Fixed (ac_core.contest.StandingStruct attribute)</a>
+        <li><a href="ac_core.html#ac_core.submit.fetch_submit">fetch_submit() (in module ac_core.submit)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.from_dict">from_dict() (ac_core.contest.StandingsDataStruct class method)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.fetch_tasks">fetch_tasks() (in module ac_core.contest)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.StandingStruct.from_dict">(ac_core.contest.StandingStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.from_dict">(ac_core.contest.TaskInfoStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.from_dict">(ac_core.contest.TaskResultsStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.from_dict">(ac_core.contest.TotalResultStruct class method)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.fetch_tasks">(in module ac_core.contest.tasks)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.from_json">from_json() (ac_core.contest.StandingsDataStruct class method)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.fetch_tasks_meta">fetch_tasks_meta() (in module ac_core.contest)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.StandingStruct.from_json">(ac_core.contest.StandingStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.from_json">(ac_core.contest.TaskInfoStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.from_json">(ac_core.contest.TaskResultsStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.from_json">(ac_core.contest.TotalResultStruct class method)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.fetch_tasks_meta">(in module ac_core.contest.tasks)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Frozen">Frozen (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult">FetchProblemResult (class in ac_core.contest.tasks)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult">FetchResult (class in ac_core.contest.tasks)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.Fixed">Fixed (ac_core.contest.standing.StandingStruct attribute)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Frozen">Frozen (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Frozen">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Frozen">(ac_core.contest.standing.TotalResultStruct attribute)</a>
 </li>
         </ul></li>
     </ul></td>
@@ -502,10 +575,12 @@
   <h2>I</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.id">id (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.id">id (ac_core.contest.ParserProblemResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserProblemResult.id">(ac_core.contest.ParserProblemResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.id">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.id">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
 </li>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.id">(ac_core.problem.ProblemResult attribute)</a>
 </li>
@@ -520,9 +595,9 @@
 </li>
         <li><a href="ac_core.html#ac_core.auth.is_logged_in">is_logged_in() (in module ac_core.auth)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.IsRated">IsRated (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.IsRated">IsRated (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.IsTeam">IsTeam (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.IsTeam">IsTeam (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -544,14 +619,58 @@
     <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.mem_cost_kb">mem_cost_kb (ac_core.result.SubmissionResult attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.memory_limit_kb">memory_limit_kb (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.memory_limit_kb">memory_limit_kb (ac_core.contest.ParserProblemResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserProblemResult.memory_limit_kb">(ac_core.contest.ParserProblemResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.memory_limit_kb">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.memory_limit_kb">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
 </li>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.memory_limit_kb">(ac_core.problem.ProblemResult attribute)</a>
 </li>
         </ul></li>
+        <li><a href="ac_core.html#ac_core.result.SubmissionResult.Status.MLE">MLE (ac_core.result.SubmissionResult.Status attribute)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.ContestListPage.model_config">model_config (ac_core.contest.ContestListPage attribute)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.model_config">(ac_core.contest.listpage.ContestListItem attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListPage.model_config">(ac_core.contest.listpage.ContestListPage attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.model_config">(ac_core.contest.ParserProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.model_config">(ac_core.contest.standing.StandingsDataStruct attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.model_config">(ac_core.contest.standing.StandingStruct attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskInfoStruct.model_config">(ac_core.contest.standing.TaskInfoStruct attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.model_config">(ac_core.contest.standing.TaskResultsStruct attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.model_config">(ac_core.contest.standing.TotalResultStruct attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.model_config">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.model_config">(ac_core.contest.tasks.FetchResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.model_config">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.model_config">(ac_core.contest.tasks.ParserResult attribute)</a>
+</li>
+          <li><a href="ac_core.html#ac_core.language.LanguageKV.model_config">(ac_core.language.LanguageKV attribute)</a>
+</li>
+          <li><a href="ac_core.modal.html#ac_core.modal.problem_test_case.ProblemTestCase.model_config">(ac_core.modal.problem_test_case.ProblemTestCase attribute)</a>
+</li>
+          <li><a href="ac_core.html#ac_core.problem.ProblemResult.model_config">(ac_core.problem.ProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.html#ac_core.result.SubmissionResult.model_config">(ac_core.result.SubmissionResult attribute)</a>
+</li>
+          <li><a href="ac_core.html#ac_core.submit.SubmitResult.model_config">(ac_core.submit.SubmitResult attribute)</a>
+</li>
+        </ul></li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li>
     module
 
@@ -562,7 +681,13 @@
 </li>
           <li><a href="ac_core.html#module-ac_core.constant">ac_core.constant</a>
 </li>
-          <li><a href="ac_core.html#module-ac_core.contest">ac_core.contest</a>
+          <li><a href="ac_core.contest.html#module-ac_core.contest">ac_core.contest</a>
+</li>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.listpage">ac_core.contest.listpage</a>
+</li>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.standing">ac_core.contest.standing</a>
+</li>
+          <li><a href="ac_core.contest.html#module-ac_core.contest.tasks">ac_core.contest.tasks</a>
 </li>
           <li><a href="ac_core.interfaces.html#module-ac_core.interfaces">ac_core.interfaces</a>
 </li>
@@ -587,8 +712,6 @@
           <li><a href="ac_core.utils.html#module-ac_core.utils.html_parse_helper">ac_core.utils.html_parse_helper</a>
 </li>
         </ul></li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.msg_txt">msg_txt (ac_core.result.SubmissionResult attribute)</a>
 </li>
     </ul></td>
@@ -599,14 +722,18 @@
   <h2>N</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.name">name (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.name">name (ac_core.contest.listpage.ContestListItem attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.FetchResult.name">(ac_core.contest.FetchResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.name">(ac_core.contest.ParserProblemResult attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.ParserProblemResult.name">(ac_core.contest.ParserProblemResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.name">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.ParserResult.name">(ac_core.contest.ParserResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.name">(ac_core.contest.tasks.FetchResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.name">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.name">(ac_core.contest.tasks.ParserResult attribute)</a>
 </li>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.name">(ac_core.problem.ProblemResult attribute)</a>
 </li>
@@ -619,7 +746,7 @@
   <h2>O</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.OldRating">OldRating (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.OldRating">OldRating (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
@@ -633,31 +760,49 @@
   <h2>P</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="ac_core.contest.html#ac_core.contest.parse_list">parse_list() (in module ac_core.contest)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.parse_list">(in module ac_core.contest.listpage)</a>
+</li>
+        </ul></li>
         <li><a href="ac_core.html#ac_core.result.parse_result">parse_result() (in module ac_core.result)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.parse_standing">parse_standing() (in module ac_core.contest)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.parse_standing">parse_standing() (in module ac_core.contest)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.parse_standing">(in module ac_core.contest.standing)</a>
 </li>
+        </ul></li>
         <li><a href="ac_core.utils.html#ac_core.utils.html_parse_helper.parse_start_end">parse_start_end() (in module ac_core.utils.html_parse_helper)</a>
 </li>
         <li><a href="ac_core.html#ac_core.problem.parse_task">parse_task() (in module ac_core.problem)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.parse_tasks">parse_tasks() (in module ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.utils.html#ac_core.utils.html_parse_helper.parse_url">parse_url() (in module ac_core.utils.html_parse_helper)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.ParserProblemResult">ParserProblemResult (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.ParserResult">ParserResult (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Penalty">Penalty (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.parse_tasks">parse_tasks() (in module ac_core.contest)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Penalty">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.parse_tasks">(in module ac_core.contest.tasks)</a>
+</li>
+        </ul></li>
+        <li><a href="ac_core.utils.html#ac_core.utils.html_parse_helper.parse_url">parse_url() (in module ac_core.utils.html_parse_helper)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult">ParserProblemResult (class in ac_core.contest)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult">(class in ac_core.contest.tasks)</a>
 </li>
         </ul></li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Pending">Pending (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult">ParserResult (class in ac_core.contest.tasks)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Penalty">Penalty (ac_core.contest.standing.TaskResultsStruct attribute)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Penalty">(ac_core.contest.standing.TotalResultStruct attribute)</a>
+</li>
+        </ul></li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Pending">Pending (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.Status.PENDING">PENDING (ac_core.result.SubmissionResult.Status attribute)</a>
 </li>
@@ -667,10 +812,10 @@
 </li>
         <li><a href="ac_core.html#ac_core.problem.ProblemResult">ProblemResult (class in ac_core.problem)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.FetchResult.problems">problems (ac_core.contest.FetchResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.problems">problems (ac_core.contest.tasks.FetchResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserResult.problems">(ac_core.contest.ParserResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.problems">(ac_core.contest.tasks.ParserResult attribute)</a>
 </li>
         </ul></li>
         <li><a href="ac_core.modal.html#ac_core.modal.problem_test_case.ProblemTestCase">ProblemTestCase (class in ac_core.modal.problem_test_case)</a>
@@ -683,14 +828,22 @@
   <h2>R</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Rank">Rank (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Rank">Rank (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.Rating">Rating (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.rated_range">rated_range (ac_core.contest.listpage.ContestListItem attribute)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.Rating">Rating (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.Status.RE">RE (ac_core.result.SubmissionResult.Status attribute)</a>
 </li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="ac_core.contest.html#ac_core.contest.ContestListPage.recent">recent (ac_core.contest.ContestListPage attribute)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListPage.recent">(ac_core.contest.listpage.ContestListPage attribute)</a>
+</li>
+        </ul></li>
         <li><a href="ac_core.utils.html#ac_core.utils.remove_prefix">remove_prefix() (in module ac_core.utils)</a>
 </li>
         <li><a href="ac_core.utils.html#ac_core.utils.remove_suffix">remove_suffix() (in module ac_core.utils)</a>
@@ -707,53 +860,43 @@
     <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.problem.SampleParseError">SampleParseError</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.schema">schema() (ac_core.contest.StandingsDataStruct class method)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Score">Score (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.StandingStruct.schema">(ac_core.contest.StandingStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.schema">(ac_core.contest.TaskInfoStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.schema">(ac_core.contest.TaskResultsStruct class method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.schema">(ac_core.contest.TotalResultStruct class method)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct.Score">(ac_core.contest.standing.TotalResultStruct attribute)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.score">score (ac_core.contest.FetchProblemResult attribute)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Score">Score (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.score">score (ac_core.contest.tasks.FetchProblemResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.Score">(ac_core.contest.TotalResultStruct attribute)</a>
+          <li><a href="ac_core.html#ac_core.problem.ProblemResult.score">(ac_core.problem.ProblemResult attribute)</a>
 </li>
-        </ul></li>
-        <li><a href="ac_core.html#ac_core.problem.ProblemResult.score">score (ac_core.problem.ProblemResult attribute)</a>
-
-        <ul>
           <li><a href="ac_core.html#ac_core.result.SubmissionResult.score">(ac_core.result.SubmissionResult attribute)</a>
 </li>
         </ul></li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.StandingsData">StandingsData (ac_core.contest.standing.StandingStruct attribute)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct">StandingsDataStruct (class in ac_core.contest.standing)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct">StandingStruct (class in ac_core.contest.standing)</a>
+</li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct.StandingsData">StandingsData (ac_core.contest.StandingStruct attribute)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct">StandingsDataStruct (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct">StandingStruct (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.FetchResult.start_time">start_time (ac_core.contest.FetchResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.start_time">start_time (ac_core.contest.tasks.FetchResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserResult.start_time">(ac_core.contest.ParserResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.start_time">(ac_core.contest.tasks.ParserResult attribute)</a>
 </li>
         </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.Status">Status (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.start_timestamp">start_timestamp (ac_core.contest.listpage.ContestListItem attribute)</a>
+</li>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.Status">Status (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.status">status (ac_core.result.SubmissionResult attribute)</a>
 </li>
         <li><a href="ac_core.interfaces.html#ac_core.interfaces.HttpUtil.HttpRespInterface.status_code">status_code (ac_core.interfaces.HttpUtil.HttpRespInterface attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.SubmissionID">SubmissionID (ac_core.contest.TaskResultsStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct.SubmissionID">SubmissionID (ac_core.contest.standing.TaskResultsStruct attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult">SubmissionResult (class in ac_core.result)</a>
 </li>
@@ -769,19 +912,19 @@
   <h2>T</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct.TaskInfo">TaskInfo (ac_core.contest.StandingStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.TaskInfo">TaskInfo (ac_core.contest.standing.StandingStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct">TaskInfoStruct (class in ac_core.contest)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskInfoStruct">TaskInfoStruct (class in ac_core.contest.standing)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.TaskName">TaskName (ac_core.contest.TaskInfoStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskInfoStruct.TaskName">TaskName (ac_core.contest.standing.TaskInfoStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.TaskResults">TaskResults (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.TaskResults">TaskResults (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct">TaskResultsStruct (class in ac_core.contest)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskResultsStruct">TaskResultsStruct (class in ac_core.contest.standing)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.TaskScreenName">TaskScreenName (ac_core.contest.TaskInfoStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TaskInfoStruct.TaskScreenName">TaskScreenName (ac_core.contest.standing.TaskInfoStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.tests">tests (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.tests">tests (ac_core.contest.tasks.FetchProblemResult attribute)</a>
 
         <ul>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.tests">(ac_core.problem.ProblemResult attribute)</a>
@@ -793,53 +936,31 @@
           <li><a href="ac_core.html#ac_core.language.LanguageKV.text">(ac_core.language.LanguageKV attribute)</a>
 </li>
         </ul></li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.time_cost_ms">time_cost_ms (ac_core.result.SubmissionResult attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.time_limit_msec">time_limit_msec (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.time_limit_msec">time_limit_msec (ac_core.contest.ParserProblemResult attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.ParserProblemResult.time_limit_msec">(ac_core.contest.ParserProblemResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.time_limit_msec">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.time_limit_msec">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
 </li>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.time_limit_msec">(ac_core.problem.ProblemResult attribute)</a>
 </li>
         </ul></li>
         <li><a href="ac_core.utils.html#ac_core.utils.time_str_2_timestamp">time_str_2_timestamp() (in module ac_core.utils)</a>
 </li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.modal.html#ac_core.modal.problem_test_case.ProblemTestCase.title">title (ac_core.modal.problem_test_case.ProblemTestCase attribute)</a>
 </li>
         <li><a href="ac_core.html#ac_core.result.SubmissionResult.Status.TLE">TLE (ac_core.result.SubmissionResult.Status attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.to_dict">to_dict() (ac_core.contest.StandingsDataStruct method)</a>
-
-        <ul>
-          <li><a href="ac_core.html#ac_core.contest.StandingStruct.to_dict">(ac_core.contest.StandingStruct method)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.TotalResult">TotalResult (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.to_dict">(ac_core.contest.TaskInfoStruct method)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.TotalResultStruct">TotalResultStruct (class in ac_core.contest.standing)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.to_dict">(ac_core.contest.TaskResultsStruct method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.to_dict">(ac_core.contest.TotalResultStruct method)</a>
-</li>
-        </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.to_json">to_json() (ac_core.contest.StandingsDataStruct method)</a>
-
-        <ul>
-          <li><a href="ac_core.html#ac_core.contest.StandingStruct.to_json">(ac_core.contest.StandingStruct method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskInfoStruct.to_json">(ac_core.contest.TaskInfoStruct method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TaskResultsStruct.to_json">(ac_core.contest.TaskResultsStruct method)</a>
-</li>
-          <li><a href="ac_core.html#ac_core.contest.TotalResultStruct.to_json">(ac_core.contest.TotalResultStruct method)</a>
-</li>
-        </ul></li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.TotalResult">TotalResult (ac_core.contest.StandingsDataStruct attribute)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.TotalResultStruct">TotalResultStruct (class in ac_core.contest)</a>
-</li>
-        <li><a href="ac_core.html#ac_core.contest.StandingStruct.Translation">Translation (ac_core.contest.StandingStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingStruct.Translation">Translation (ac_core.contest.standing.StandingStruct attribute)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -849,14 +970,24 @@
   <h2>U</h2>
   <table style="width: 100%" class="indextable genindextable"><tr>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="ac_core.html#ac_core.contest.FetchProblemResult.url">url (ac_core.contest.FetchProblemResult attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.ContestListPage.up_comming">up_comming (ac_core.contest.ContestListPage attribute)</a>
 
         <ul>
-          <li><a href="ac_core.html#ac_core.contest.FetchResult.url">(ac_core.contest.FetchResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListPage.up_comming">(ac_core.contest.listpage.ContestListPage attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.ParserProblemResult.url">(ac_core.contest.ParserProblemResult attribute)</a>
+        </ul></li>
+        <li><a href="ac_core.contest.html#ac_core.contest.listpage.ContestListItem.url">url (ac_core.contest.listpage.ContestListItem attribute)</a>
+
+        <ul>
+          <li><a href="ac_core.contest.html#ac_core.contest.ParserProblemResult.url">(ac_core.contest.ParserProblemResult attribute)</a>
 </li>
-          <li><a href="ac_core.html#ac_core.contest.ParserResult.url">(ac_core.contest.ParserResult attribute)</a>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchProblemResult.url">(ac_core.contest.tasks.FetchProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.FetchResult.url">(ac_core.contest.tasks.FetchResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserProblemResult.url">(ac_core.contest.tasks.ParserProblemResult attribute)</a>
+</li>
+          <li><a href="ac_core.contest.html#ac_core.contest.tasks.ParserResult.url">(ac_core.contest.tasks.ParserResult attribute)</a>
 </li>
           <li><a href="ac_core.html#ac_core.problem.ProblemResult.url">(ac_core.problem.ProblemResult attribute)</a>
 </li>
@@ -869,11 +1000,11 @@
     <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="ac_core.html#ac_core.url.url_2_contest_id">url_2_contest_id() (in module ac_core.url)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.UserIsDeleted">UserIsDeleted (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.UserIsDeleted">UserIsDeleted (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.UserName">UserName (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.UserName">UserName (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
-        <li><a href="ac_core.html#ac_core.contest.StandingsDataStruct.UserScreenName">UserScreenName (ac_core.contest.StandingsDataStruct attribute)</a>
+        <li><a href="ac_core.contest.html#ac_core.contest.standing.StandingsDataStruct.UserScreenName">UserScreenName (ac_core.contest.standing.StandingsDataStruct attribute)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -935,9 +1066,9 @@
       
     </aside>
   </div>
-</div><script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/sphinx_highlight.js"></script>
-    <script src="_static/scripts/furo.js"></script>
+</div><script src="_static/documentation_options.js?v=82a12e72"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>
